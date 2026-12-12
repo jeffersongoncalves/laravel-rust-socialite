@@ -2,6 +2,10 @@
 
 # Laravel Rust Socialite
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-socialite?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-socialite/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-socialite/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-socialite/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-socialite?style=flat-square)](LICENSE.md)
+
 Account linking and ready-made login routes on top of the social login of [Laravel for Rust](https://laravel.com/rust/docs) (`laravel::auth::social`): a `social_accounts` table that links each provider account to a user (with its encrypted tokens), a resolver that finds or registers the user, and redirect/callback handlers that log them in.
 
 A Rust take on [jeffersongoncalves/laravel-socialite](https://github.com/jeffersongoncalves/laravel-socialite), the base of [filament-socialite](https://github.com/jeffersongoncalves/filament-socialite). The PHP package needed laravel/socialite; here the framework's social login does the OAuth part. Same design as [laravel-go-socialite](https://github.com/jeffersongoncalves/laravel-go-socialite).
